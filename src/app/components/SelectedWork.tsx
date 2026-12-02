@@ -59,7 +59,7 @@ export default function SelectedWork() {
     <section id="work" className="section page-width work-section" aria-labelledby="work-title">
       <div className="section-heading">
         <div><p className="eyebrow">01 / SELECTED WORK</p><h2 id="work-title">From moving parts<br />to working systems.</h2></div>
-        <p>Internal tools, integrations, and AI-assisted workflows I helped build. Each case shows the problem, my contribution, and delivery status.</p>
+        <p>Production workflows, internal tools, and AI-assisted systems delivered across Operations, Support, HR, and Marketing — showing the problem, my contribution, and live status.</p>
       </div>
       <div className="case-grid">{projects.map((project, index) => <ProjectCard project={project} index={index} key={project.id} />)}</div>
     </section>
